@@ -1,0 +1,12 @@
+Mã SV   Họ tên                Python    CSDL     ĐTB  Xếp loại
+----------------------------------------------------------------
+SV01    Nguyen An                8.0     7.5    7.75  Khá
+SV02    Tran Binh                9.0     8.5    8.75  Giỏi
+SV03    Le Cuong                 6.0     7.0    6.50  Khá
+SV04    Pham Dung                4.5     5.0    4.75  Yếu
+SV05    Hoang Em                 3.0     4.0    3.50  Yếu
+SV06    Vu Phuong                7.5     6.5    7.00  Khá
+----------------------------------------------------------------
+Tổng số sinh viên: 6
+Điểm trung bình cao nhất: 8.75
+Sinh viên đạt kết quả cao nhất: SV02 - Tran Binh
